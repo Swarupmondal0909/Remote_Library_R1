@@ -1,0 +1,17 @@
+Name: Types
+Type: FolderType
+Children:
+- Name: Motor
+  Id: g=20e9f258d416682b21e3d72489b80571
+  Supertype: BaseObjectType
+  Children:
+  - Name: Name
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "0"
+  - Name: Power
+    Type: BaseDataVariableType
+    DataType: Float
+  - Name: Speed
+    Type: BaseDataVariableType
+    DataType: Float
