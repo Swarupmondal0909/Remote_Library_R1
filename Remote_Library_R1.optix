@@ -22,10 +22,10 @@ Project:
    Module: FTOptix.UI
    Version: 18.1
  Statistics:
-  TotalNodeCount: 68
-  Objects: 15
-  ObjectTypes: 2
-  Variables: 51
+  TotalNodeCount: 145
+  Objects: 31
+  ObjectTypes: 3
+  Variables: 111
   VariableTypes: 0
   DataTypes: 0
   Methods: 0
